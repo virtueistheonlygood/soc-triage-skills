@@ -12,7 +12,7 @@ the file that implements the control; "Check" is how it is verified.
 | OWASP MCP Top 10 | 2025 | beta |
 | OWASP Agentic Skills Top 10 (AST10) | v1 public review | incubator |
 
-Review this file whenever one of these changes. Last reviewed: 2026-12-21.
+Review this file whenever one of these changes. Last reviewed: 2026-12-23.
 
 Abbreviations for "Where": `SKILL` = `plugins/soc-triage/skills/triage/SKILL.md`,
 `refs/` = that skill's `references/` folder.
