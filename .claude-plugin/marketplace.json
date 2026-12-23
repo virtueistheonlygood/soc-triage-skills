@@ -1,0 +1,19 @@
+{
+  "name": "soc-triage-skills",
+  "description": "Vendor-neutral Claude Code skills for SOC senior analysts to triage and investigate security events on any EDR, SIEM, IdP, SSE, cloud, email or SaaS platform, with optional vendor skills.",
+  "owner": {
+    "name": "soc-triage-skills contributors"
+  },
+  "plugins": [
+    {
+      "name": "soc-triage",
+      "source": "./plugins/soc-triage",
+      "description": "Vendor-neutral, evidence-first, read-only-by-default triage skills for SOC analysts, built against the OWASP LLM, Agentic, MCP and Agentic Skills Top 10s."
+    },
+    {
+      "name": "soc-triage-vendors",
+      "source": "./plugins/soc-triage-vendors",
+      "description": "Optional skills for CrowdStrike, Wiz, Netskope, Cloudflare, Coralogix and Atlassian. Install alongside soc-triage, only if your team uses these platforms."
+    }
+  ]
+}

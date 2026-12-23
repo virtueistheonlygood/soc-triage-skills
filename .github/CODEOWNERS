@@ -1,0 +1,15 @@
+# Maintainers of this repository. Forks and internal mirrors: replace the
+# owner below with your own GitHub user or team.
+#
+# Branch protection on main must require pull requests and passing CI
+# (commit signing is planned, see SECURITY.md). GitHub does not let authors approve their own pull requests, so
+# while there is one maintainer no review can be required. Once there are two
+# or more, also require CODEOWNER review, and two approvals for changes under
+# plugins/ (OWASP AST01, AST09).
+
+*                   @virtueistheonlygood
+/plugins/           @virtueistheonlygood
+/.claude-plugin/    @virtueistheonlygood
+/.github/           @virtueistheonlygood
+/tools/             @virtueistheonlygood
+/docs/hooks/        @virtueistheonlygood

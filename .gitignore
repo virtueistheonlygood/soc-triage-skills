@@ -1,0 +1,101 @@
+# This file lowers the chance of committing sensitive files. It is not a
+# security control on its own: `git add -f` bypasses it. CI (gitleaks, the
+# linter's leak scan) and GitHub push protection are the backstops.
+
+# --- Secrets, credentials and keys: never commit
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.kdbx
+*.gpg
+*.asc
+*.ovpn
+id_rsa*
+id_dsa*
+id_ecdsa*
+id_ed25519*
+.netrc
+.npmrc
+.pypirc
+.git-credentials
+credentials*.json
+service-account*.json
+*-sa.json
+token*.txt
+*.tfstate
+*.tfstate.*
+*.tfvars
+kubeconfig
+.aws/
+.azure/
+.gcloud/
+
+# --- Claude Code and soc-triage local files: per analyst, never shared
+.mcp.json
+.claude/settings.local.json
+.claude/*.local.*
+CLAUDE.local.md
+org-context.md
+# ...except the synthetic one in the example overlay, which must ship
+!docs/examples/org-overlay/plugins/soc-triage-org/skills/org-knowledge/references/org-context.md
+mcp-inventory.md
+/knowledge/
+.leak-denylist
+*denylist*.txt
+*.denylist
+
+# --- Real case data must never enter the repository
+samples/
+cases/
+exports/
+evidence/
+*.log
+*.csv
+*.tsv
+*.jsonl
+*.ndjson
+*.har
+*.eml
+*.msg
+*.pcap
+*.pcapng
+*.cap
+*.evtx
+*.etl
+*.dmp
+*.mem
+*.vmem
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+# Screenshots of consoles leak tenant data; the repository ships no images.
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.pdf
+
+# --- Tooling and editors
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+gitleaks
+gitleaks_*
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db

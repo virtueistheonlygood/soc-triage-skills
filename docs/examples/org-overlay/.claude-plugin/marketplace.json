@@ -1,0 +1,12 @@
+{
+  "name": "soc-triage-org",
+  "owner": { "name": "Example Corp SOC" },
+  "metadata": { "description": "Private org knowledge for the soc-triage plugin (example)." },
+  "plugins": [
+    {
+      "name": "soc-triage-org",
+      "source": "./plugins/soc-triage-org",
+      "description": "Organization gotchas, known-benign patterns, runbooks, org context and platform skills for soc-triage."
+    }
+  ]
+}

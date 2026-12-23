@@ -1,0 +1,9 @@
+config:
+  default: true
+  MD013: false        # line length: prose and tables wrap naturally
+  MD033: false        # inline HTML allowed in templates
+  MD041: false        # templates start with placeholders
+  MD024:
+    siblings_only: true
+ignores:
+  - "node_modules/**"

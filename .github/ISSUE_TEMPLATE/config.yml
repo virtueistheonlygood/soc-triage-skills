@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a vulnerability (private)
+    url: https://github.com/virtueistheonlygood/soc-triage-skills/security/advisories/new
+    about: Approval bypasses, prompt-injection bypasses, hidden content in skills, or leaked secrets or organization data. Never open a public issue for these.

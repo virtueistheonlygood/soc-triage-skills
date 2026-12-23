@@ -1,0 +1,29 @@
+{
+  "extraKnownMarketplaces": {
+    "soc-triage-skills": {
+      "source": {
+        "source": "github",
+        "repo": "virtueistheonlygood/soc-triage-skills",
+        "ref": "v0.1.0"
+      },
+      "autoUpdate": false
+    }
+  },
+  "enabledPlugins": {
+    "soc-triage@soc-triage-skills": true,
+    "soc-triage-vendors@soc-triage-skills": false
+  },
+  "permissions": {
+    "deny": [
+      "mcp__plugin_<edr-plugin>_<server>__<host-containment-tool>",
+      "mcp__plugin_<edr-plugin>_<server>__<exclusion-create-tool>",
+      "mcp__<cnapp-server>__<remediation-tool>",
+      "mcp__claude_ai_<EdgeConnector>__<policy-edit-tool>"
+    ],
+    "ask": [
+      "mcp__plugin_<case-plugin>_<server>__<create-issue-tool>",
+      "mcp__<cnapp-server>__<update-issue-tool>"
+    ]
+  },
+  "allowManagedPermissionRulesOnly": true
+}
