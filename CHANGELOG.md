@@ -10,7 +10,7 @@ or forks. Read it before changing your pinned tag.
 
 ## [Unreleased]
 
-## [0.1.0] - 2026-12-21
+## [0.1.0] - 2026-12-23
 
 First public release. It combines the earlier unreleased drafts 0.1.0 to
 0.7.0.
