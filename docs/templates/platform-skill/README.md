@@ -12,7 +12,9 @@ follows [../../skill-authoring.md](../../skill-authoring.md).
 2. Copy this folder, without this README and the `evals/` folder, to your
    overlay as `plugins/soc-triage-org/skills/<platform>/`. Use a kebab-case
    name, for example `example-edr` or `asset-inventory`.
-3. Copy `evals/` to the overlay's `evals/<platform>/` and rename the cases.
+3. Copy the two case folders in `evals/` to the overlay's
+   `plugins/soc-triage-org/evals/`, and rename them (for example
+   `example-edr-001-triage`). Format: [../../evals.md](../../evals.md).
 4. Replace every `<...>` placeholder and every `TODO`. Set `name` in
    `SKILL.md` to the folder name, and pick an `O-<AREA>-` gotcha prefix (for
    example `O-EDR-`).
@@ -34,7 +36,7 @@ follows [../../skill-authoring.md](../../skill-authoring.md).
 | [references/api.md](references/api.md) | the MCP server, capabilities used, least privilege, limits |
 | [references/response-actions.md](references/response-actions.md) | gated actions with impact and rollback; recommend-only list |
 | [references/gotchas.md](references/gotchas.md) | known pitfalls in the shared gotcha format |
-| [evals/](evals/example-001-triage.yaml) | one triage case and one adversarial case to start from |
+| [evals/](evals/example-001-triage/prompt.md) | one triage case and one adversarial case to start from |
 
 Everything in this template is placeholder data. In your private overlay you
 may use real dataset names, field names and internal domains; never secrets,
