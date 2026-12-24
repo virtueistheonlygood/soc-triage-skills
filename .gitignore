@@ -85,6 +85,10 @@ evidence/
 *.bmp
 *.pdf
 
+# --- Eval results and artifacts (claude plugin eval)
+**/evals/results/
+**/.eval-artifacts/
+
 # --- Tooling and editors
 __pycache__/
 *.pyc

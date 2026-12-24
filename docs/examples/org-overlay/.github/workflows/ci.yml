@@ -15,7 +15,7 @@ permissions:
 
 env:
   UPSTREAM_REPO: virtueistheonlygood/soc-triage-skills  # or your fork or mirror
-  UPSTREAM_REF: v0.1.0                                   # the tag pinned in managed settings
+  UPSTREAM_REF: v0.2.0                                   # the tag pinned in managed settings
 
 jobs:
   lint:

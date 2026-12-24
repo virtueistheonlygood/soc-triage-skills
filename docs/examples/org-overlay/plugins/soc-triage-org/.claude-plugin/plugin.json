@@ -1,6 +1,6 @@
 {
   "name": "soc-triage-org",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Organization knowledge pack and platform skills for the soc-triage plugin (example template).",
   "author": { "name": "Example Corp SOC" },
   "license": "UNLICENSED",

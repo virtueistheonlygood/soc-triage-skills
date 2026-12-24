@@ -17,7 +17,7 @@ Agentic Applications, MCP, and Agentic Skills (see
 ## Quick start
 
 ```bash
-claude plugin marketplace add virtueistheonlygood/soc-triage-skills#v0.1.0
+claude plugin marketplace add virtueistheonlygood/soc-triage-skills#v0.2.0
 claude plugin install soc-triage@soc-triage-skills
 # optional: skills for CrowdStrike, Wiz, Netskope, Cloudflare, Coralogix, Atlassian
 claude plugin install soc-triage-vendors@soc-triage-skills
@@ -101,9 +101,9 @@ platform requires a new security review (OWASP AST10).
 plugins/soc-triage/               core plugin, vendor-neutral (Markdown only)
   skills/triage/                  core skill, references, templates
 plugins/soc-triage-vendors/       optional vendor skills (Markdown only)
+plugins/*/evals/                  eval cases for `claude plugin eval` (docs/evals.md)
 docs/                             setup, customizing, vendors, org deployment, org overlay, threat model, OWASP matrix, MCP mapping, optional audit hook
 docs/templates/platform-skill/    template for skills covering your other platforms and in-house MCP servers
-evals/                            synthetic and adversarial test cases
 tools/lint_skills.py              repository linter used by CI (`--overlay` for private overlays)
 ```
 
@@ -119,7 +119,8 @@ tools/lint_skills.py              repository linter used by CI (`--overlay` for 
    email) (done)
 8. Local customization guide that survives upgrades; linter support for
    overlays (done)
-9. Automated evals with `claude plugin eval`, cross-tool playbooks, v1.0.0
+9. Automated evals with `claude plugin eval` (done in 0.2.0)
+10. Cross-tool playbooks, v1.0.0
 
 ## Contributing and security
 

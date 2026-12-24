@@ -13,7 +13,7 @@
 ### Option A: from GitHub, pinned to a release (recommended)
 
 ```bash
-claude plugin marketplace add virtueistheonlygood/soc-triage-skills#v0.1.0
+claude plugin marketplace add virtueistheonlygood/soc-triage-skills#v0.2.0
 claude plugin install soc-triage@soc-triage-skills
 # optional, only if your team uses CrowdStrike, Wiz, Netskope, Cloudflare,
 # Coralogix or Atlassian (see vendors.md):
@@ -35,8 +35,8 @@ On a machine without a GitHub SSH key, set `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1`.
 ```bash
 git clone https://github.com/virtueistheonlygood/soc-triage-skills.git
 cd soc-triage-skills
-git checkout v0.1.0
-git rev-parse HEAD   # must match the commit SHA in the v0.1.0 release notes
+git checkout v0.2.0
+git rev-parse HEAD   # must match the commit SHA in the v0.2.0 release notes
 claude plugin marketplace add "$PWD"
 claude plugin install soc-triage@soc-triage-skills
 ```

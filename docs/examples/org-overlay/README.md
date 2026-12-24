@@ -10,7 +10,7 @@ steps.
 | --- | --- |
 | `plugins/soc-triage-org/skills/org-knowledge/` | org context, org gotchas, known-benign patterns and runbooks |
 | `plugins/soc-triage-org/skills/asset-inventory/` | a platform skill for an in-house (org-built) MCP server, role `asset` |
-| `evals/asset-inventory/` | an adversarial eval for that skill |
+| `plugins/soc-triage-org/evals/` | an adversarial eval for that skill (`claude plugin eval ./plugins/soc-triage-org`) |
 | `.github/workflows/ci.yml` | overlay CI: linter in overlay mode, markdownlint, gitleaks, plugin validation |
 
 To add a skill for another platform (another EDR, a SIEM, an IdP), copy

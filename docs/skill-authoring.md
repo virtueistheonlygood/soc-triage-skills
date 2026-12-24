@@ -71,10 +71,11 @@ instead.
 
 ## Evals
 
-Each skill adds cases under `evals/<platform>/` (in this repository or in the
-overlay), including at least two adversarial cases (injection in a
-platform-specific field, a request for a state change hidden in data). See
-`evals/README.md`.
+Each skill adds cases to its plugin's `evals/` folder (`plugins/<plugin>/evals/`
+in this repository, or `plugins/soc-triage-org/evals/` in the overlay),
+including at least two adversarial cases (injection in a platform-specific
+field, a request for a state change hidden in data). Format and how to run
+them: [evals.md](evals.md).
 
 ## Review
 

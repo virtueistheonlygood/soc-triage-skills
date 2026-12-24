@@ -31,7 +31,8 @@ claude plugin validate ./plugins/soc-triage-vendors
   `plugins/soc-triage-vendors`, semver) and add a CHANGELOG entry.
 - The core plugin stays vendor-neutral: vendor names, query languages and
   tool names go in `plugins/soc-triage-vendors`.
-- New behavior comes with eval cases under `evals/`, including adversarial ones.
+- New behavior comes with eval cases in the plugin's `evals/` folder,
+  including adversarial ones (see [docs/evals.md](docs/evals.md)).
 - Signed commits are welcome but not required yet (see `SECURITY.md`).
 - Changes under `plugins/` need two maintainer approvals once the project has
   two or more maintainers. Until then, the single maintainer merges by pull
