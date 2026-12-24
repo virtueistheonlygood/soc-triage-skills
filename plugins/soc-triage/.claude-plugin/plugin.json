@@ -1,7 +1,7 @@
 {
   "name": "soc-triage",
   "displayName": "SOC Triage",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Vendor-neutral, evidence-first triage and investigation skills for SOC senior analysts. Works with any platform by role, through MCP servers each analyst or organization configures; ships no code, hooks, MCP servers or credentials.",
   "author": {
     "name": "soc-triage-skills contributors"

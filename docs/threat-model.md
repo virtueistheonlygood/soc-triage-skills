@@ -68,6 +68,12 @@ provides. The private overlay follows the same Markdown-only rule.
   or, where servers are organization-provided, of the administrators
   ([org-deployment.md](org-deployment.md)).
 - A tool's own data may be wrong (mis-parsed logs, stale inventory).
+- The eval cases ship inside the installed plugins, including adversarial
+  prompts. They are Markdown, never loaded as skills, and inert unless
+  someone runs `claude plugin eval`. Their `allowed_tools` are limited to
+  `Skill` and `Read`, so a case cannot change anything even when run. The
+  CI eval workflow is manual, needs a repository secret and never runs on
+  pull requests.
 - The optional `soc-triage-vendors` plugin depends on the core plugin's
   rules. Installed alone, its skills tell Claude to work read-only and
   propose no response actions, but that is an instruction, not an enforced

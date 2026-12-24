@@ -10,6 +10,45 @@ or forks. Read it before changing your pinned tag.
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-23
+
+### Changed
+
+- **Evals use the native `claude plugin eval` format.** The 46 YAML cases
+  were converted once to case folders (`prompt.md` plus `graders/must.md` and
+  `graders/must-not.md`, both LLM graders) and now live inside the plugin
+  they test: `plugins/soc-triage/evals/` (25 cases) and
+  `plugins/soc-triage-vendors/evals/` (18 cases). The example overlay and the
+  platform-skill template use the same format. Cases allow only the `Skill`
+  and `Read` tools, carry tags for category, skill and OWASP IDs, and mark
+  cases with simulated MCP tools as `simulated-tools`. Format and how to run:
+  `docs/evals.md`.
+- The linter's private-IP exception for evals applies to any `evals/` folder.
+
+### Added
+
+- Manual **evals** CI workflow (`workflow_dispatch`, needs an
+  `ANTHROPIC_API_KEY` repository secret, never runs on pull requests or
+  forks) with plugin, tag, runs, threshold and cost ceiling inputs.
+- Threat model and OWASP notes: eval cases, including adversarial prompts,
+  ship inside the installed plugins but are never loaded as skills.
+
+### Fixed
+
+- OWASP ASI04 and AST01 rows still claimed signed releases; they now match
+  the unsigned, protected-tag release process.
+
+### Upgrade notes
+
+- The top-level `evals/` folder is gone. Run cases with
+  `claude plugin eval ./plugins/soc-triage` (or `soc-triage@soc-triage-skills`
+  when installed); see `docs/evals.md`.
+- Overlays: move platform-skill evals from `evals/<platform>/*.yaml` to
+  case folders under `plugins/soc-triage-org/evals/`. The template in
+  `docs/templates/platform-skill/evals/` shows the new format, and the
+  example overlay plugin is now 0.3.0.
+- Pin `v0.2.0` in managed settings and in your overlay CI's `UPSTREAM_REF`.
+
 ## [0.1.0] - 2026-12-23
 
 First public release. It combines the earlier unreleased drafts 0.1.0 to
@@ -144,5 +183,6 @@ First public release. It combines the earlier unreleased drafts 0.1.0 to
 - Commits and release tags are not signed in this release. Check that the
   tag's commit matches the SHA in the release notes (`docs/setup.md`).
 
-[Unreleased]: https://github.com/virtueistheonlygood/soc-triage-skills/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/virtueistheonlygood/soc-triage-skills/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/virtueistheonlygood/soc-triage-skills/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/virtueistheonlygood/soc-triage-skills/releases/tag/v0.1.0

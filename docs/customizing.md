@@ -56,7 +56,7 @@ Then rename and fill in:
    counts as "not in use".
 4. `org-knowledge/references/gotchas.md`, `known-benign.md`, `runbooks.md`:
    delete the example entries and add yours.
-5. `skills/asset-inventory/` and `evals/asset-inventory/`: these describe a
+5. `skills/asset-inventory/` and `evals/asset-001-notes-injection/`: these describe a
    fictional server. Delete them, or keep them only as a pattern until you
    have written your first platform skill. Delete its row in org context too.
 6. `README.md`: rewrite it for your team.
@@ -82,9 +82,9 @@ Copy the template, then follow the five steps in
 ```bash
 cp -R soc-triage-skills/docs/templates/platform-skill \
   soc-triage-org/plugins/soc-triage-org/skills/<platform>
-mkdir -p soc-triage-org/evals/<platform>
+mkdir -p soc-triage-org/plugins/soc-triage-org/evals
 mv soc-triage-org/plugins/soc-triage-org/skills/<platform>/evals/* \
-  soc-triage-org/evals/<platform>/
+  soc-triage-org/plugins/soc-triage-org/evals/
 rmdir soc-triage-org/plugins/soc-triage-org/skills/<platform>/evals
 rm soc-triage-org/plugins/soc-triage-org/skills/<platform>/README.md
 ```
@@ -97,7 +97,7 @@ Rename list for a new platform skill:
   example `O-EDR-`.
 - `references/api.md`: the real tool name prefix and the capabilities you
   use, with read-only mode stated.
-- The eval files: their `id` and file names.
+- The eval case folders: their names and the case ID in each grader.
 
 ## Deploy the overlay
 
@@ -138,7 +138,8 @@ Each layer upgrades on its own schedule.
    columns, renamed roles, new gotcha fields.
 5. Re-run `/soc-triage:mcp-inventory` on a pilot laptop and compare it with
    your org context.
-6. Run the upstream adversarial evals and your overlay evals on the pilot
+6. Run the upstream security evals (`claude plugin eval
+   soc-triage@soc-triage-skills --tag security`) and your overlay evals on the pilot
    before rolling out.
 
 ### Team overlay

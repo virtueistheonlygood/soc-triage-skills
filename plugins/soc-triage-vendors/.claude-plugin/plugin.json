@@ -1,7 +1,7 @@
 {
   "name": "soc-triage-vendors",
   "displayName": "SOC Triage vendor skills",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Optional vendor skills for the soc-triage plugin: CrowdStrike, Wiz, Netskope, Cloudflare, Coralogix and Atlassian. Requires soc-triage. Uses the vendor MCP servers you configure; ships no code, hooks, MCP servers or credentials.",
   "author": {
     "name": "soc-triage-skills contributors"

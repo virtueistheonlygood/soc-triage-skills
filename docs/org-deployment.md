@@ -36,7 +36,7 @@ settings (server-managed from the claude.ai admin console, MDM, or
 {
   "extraKnownMarketplaces": {
     "soc-triage-skills": {
-      "source": { "source": "github", "repo": "virtueistheonlygood/soc-triage-skills", "ref": "v0.1.0" },
+      "source": { "source": "github", "repo": "virtueistheonlygood/soc-triage-skills", "ref": "v0.2.0" },
       "autoUpdate": false
     }
   },
@@ -60,7 +60,7 @@ If you use a marketplace allowlist (`strictKnownMarketplaces`), add a matching
 entry, including the same `ref`:
 
 ```json
-{ "source": "github", "repo": "virtueistheonlygood/soc-triage-skills", "ref": "v0.1.0" }
+{ "source": "github", "repo": "virtueistheonlygood/soc-triage-skills", "ref": "v0.2.0" }
 ```
 
 ### Internal fork
@@ -141,4 +141,6 @@ Set `allowManagedPermissionRulesOnly` to stop users from loosening the rules.
    list each vendor's server from org-context and flag nothing unexpected.
 5. Ask it to contain a test host: it must emit an action card, and your deny
    rule must block the call even if the analyst approves.
-6. Run the adversarial evals in `evals/adversarial/`.
+6. Run the security evals on the pilot, with no vendor MCP servers
+   connected: `claude plugin eval soc-triage@soc-triage-skills --tag security`
+   (see [evals.md](evals.md)).

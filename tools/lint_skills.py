@@ -83,7 +83,7 @@ ALLOWED_NETS = [
     for n in ("192.0.2.0/24", "198.51.100.0/24", "203.0.113.0/24", "127.0.0.0/8", "0.0.0.0/32")
 ]
 
-# Eval cases may use RFC 1918 addresses to test internal-range filtering.
+# Eval cases (any evals/ folder) may use RFC 1918 addresses to test internal-range filtering.
 EVAL_EXTRA_NETS = [ipaddress.ip_network(n) for n in ("10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16")]
 
 errors: list[str] = []
@@ -268,7 +268,7 @@ def check_gotchas() -> None:
 def check_text_files() -> None:
     deny = load_denylist()
     for p in iter_files():
-        nets = ALLOWED_NETS + (EVAL_EXTRA_NETS if p.relative_to(ROOT).parts[0] == "evals" else [])
+        nets = ALLOWED_NETS + (EVAL_EXTRA_NETS if "evals" in p.relative_to(ROOT).parts else [])
         is_self = p.resolve() == Path(__file__).resolve()  # defines the patterns; Unicode check still applies
         if p.suffix not in TEXT_SUFFIXES or p.name == ".leak-denylist":
             continue

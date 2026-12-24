@@ -37,7 +37,7 @@ soc-triage-org/                         internal repository
     skills/<platform>/                  one per other platform or in-house MCP server
       SKILL.md
       references/                       alert-types, queries, api, response-actions, gotchas
-  evals/<platform>/                     synthetic cases for each platform skill
+    evals/<case-id>/                    synthetic cases (prompt.md, graders/), see evals.md
 ```
 
 Deploy it like the public plugin: register the internal marketplace in managed
@@ -84,8 +84,10 @@ server), write a platform skill in the overlay:
 4. **Register it** in the org context's "Approved MCP servers" table:
    platform, role, tool prefix, origin, mode, and `soc-triage-org:<platform>`
    as the skill.
-5. **Add evals** under `evals/<platform>/` in the overlay, including at least
-   two adversarial cases, and run them before each overlay release.
+5. **Add evals** under `plugins/soc-triage-org/evals/` in the overlay,
+   including at least two adversarial cases, and run them before each
+   overlay release with `claude plugin eval ./plugins/soc-triage-org`
+   (see [evals.md](evals.md)).
 
 The core skill loads the platform skill named in org context in triage
 step 3. If you name an org skill next to a `soc-triage-vendors` skill for
