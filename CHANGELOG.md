@@ -10,7 +10,7 @@ or forks. Read it before changing your pinned tag.
 
 ## [Unreleased]
 
-## [0.2.0] - 2026-12-23
+## [0.2.0] - 2026-12-29
 
 ### Changed
 
